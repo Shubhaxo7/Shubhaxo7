@@ -20,12 +20,12 @@
 ## 🥷 About Me
 
 ```yaml
-name: Shubham Lokhande
-role: Assistant Professor @ Engineering College, Nagpur
-also: Cybersecurity Expert | Ethical Hacker | Software Developer
-founder: TuteHub (tutehub.in) & CyberMonk (@cybermonk.tutehub)
-mission: "Cybersecurity ko itni aasan bhasha me sikhana ki beginner bhi pro ban jaye"
-currently: Teaching practical hacking, building TuteHub, creating daily CyberMonk content
+Name: Shubham Lokhande
+Role: Assistant Professor @ Engineering College, Nagpur
+Also: Cybersecurity Expert | Ethical Hacker | Software Developer
+Founder: TuteHub (tutehub.in) & CyberMonk (@cybermonk.tutehub)
+Mission: "Cybersecurity ko itni aasan bhasha me sikhana ki beginner bhi pro ban jaye"
+Currently: Teaching practical hacking, building TuteHub, creating daily CyberMonk content
 ```
 
 Main students ko **practical cybersecurity** sikhata hu — sirf theory nahi, real labs, real tools, real scenarios. Mera maanna hai: *"Password strong, iraade strong."* 💪
