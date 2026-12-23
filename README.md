@@ -32,7 +32,7 @@ Main students ko **practical cybersecurity** sikhata hu — sirf theory nahi, re
 
 ---
 
-## 🌐 TuteHub — [tutehub.in](https://tutehub.in)
+## 🌐 TuteHub — [Tutehub.in](https://tutehub.in)
 
 <div align="center">
 
@@ -47,7 +47,7 @@ Main students ko **practical cybersecurity** sikhata hu — sirf theory nahi, re
 
 </div>
 
-### 🥷 CyberMonk — Daily Cybersecurity, Aasan Bhasha Me
+### 🥷 CyberMonk — Daily Cybersecurity
 
 Roz Instagram par **[@cybermonk.tutehub](https://www.instagram.com/cybermonk.tutehub)** par cybersecurity ke concepts animation ke saath samjhata hu — networking basics se lekar ethical hacking tools tak, hamesha **ethical aur lab-only** approach ke saath. Har video ke saath free PDF cheat sheet bhi milti hai. 📩
 
